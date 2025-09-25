@@ -71,8 +71,8 @@ go build -o crm .
 
 ```bash
 # Ajouter deux contacts
-go run . add --first Mathis --last Oudjane --email mathis@gmail.com
-go run . add --first Jonathan --last Hayot --phone 0123456789
+go run . add --first Mathias --last Detrez --email mathias@gmail.com
+go run . add --first Arthur --last Detrez --phone 0123456789
 
 # Lister les contacts
 go run . list
